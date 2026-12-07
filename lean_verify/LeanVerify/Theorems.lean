@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms merops_bee_eater_filter_reentrancy_blocked
+#print axioms merops_bee_eater_filter_underpaid_rejected
+#print axioms merops_bee_eater_filter_zero_owner_rejected
+#print axioms merops_bee_eater_filter_mint_preserves_cap
+#print axioms merops_bee_eater_filter_mint_conserves_supply_diff
+end LeanVerify
